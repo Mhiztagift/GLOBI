@@ -1,0 +1,132 @@
+body{
+    margin: 2px;
+    border: 2px;
+    padding: 2px;
+
+.head{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+    border: solid;
+    border-color: white;
+    background-color: rgb(0, 114, 198);
+    display: flex;
+    justify-content: space-between;/*Aligns items to the left and right*/
+    align-items: center;/*Aligns items vertically in the center*/
+}
+
+.head img{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    padding-left: 10px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    font-size: 100px;
+    font-weight: bolder;
+}
+
+.logo-title img {
+    margin-right: 10px;
+    width: 150px;
+    height:150px;
+}
+nav.head ul {
+    display: flex;
+    align-items: right;
+    margin-right: 5%;
+    padding:0;
+    list-style-type: none;/*Remove bullet points from list items*/
+}
+
+nav.head ul li {
+margin-left: 20px;
+}
+
+nav.head ul li a{
+    color: white;
+    text-decoration: none;
+    list-style: none;
+}
+
+nav.head ul li a:hover{
+    cursor:pointer;
+    color: yellow;
+}
+.Main-Section {
+    display: grid;
+    grid-template-columns: 1fr 300px; /* Adjust 300px to your desired profile Width */
+    gap: 40px;
+    padding: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 60px;
+    display: flex;
+    background-color: white;
+
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.icon img{
+    width: 10px;
+    height: 10px;
+    margin-right:10px; /*optinal spacing */
+    display: flex;
+    align-items: right;
+}
+
+.profile img {
+    width: 800px; /* Adjust the width as needed */
+    height: 800px;
+    border-radius: 50%;
+    align-items: left;
+}
+
+.profile img :hover {
+    cursor: pointer;
+    transform: scale(1.05); /* Slightly enlarge the image on hover */
+    transition: transform 0.3s ease; /* Smooth transition effect */
+}
+
+.T1 {
+    font-family:Arial, Helvetica, sans-serif;
+    display: flex;
+    font-size: 40px;
+}
+
+.last-row{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 30px;
+    background-color: black;
+    gap: 40px; /* space between each class */
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+
+}
+
+.Sub {
+    border: solid;
+    border-color: none;
+    border-radius: 2px;
+    padding: 5px;
+    background-color: rgb(118, 129, 138);
+    font-weight: bold;
+}
+
+
+.Sub :hover {
+    background-color: rgb(0, 114, 198);
+    color: white;
+    cursor: pointer;
+}
+}
